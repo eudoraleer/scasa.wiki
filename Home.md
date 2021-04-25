@@ -43,7 +43,7 @@ List of options:
 Use `--help,h` to view all options to scasa.
 ~~~
 > scasa
-example: scasa --help
+Example: scasa --help
 
 (List of options)
 ~~~
@@ -87,14 +87,14 @@ Arguments available (Default is YES):
 ~~~
 
 ### 5. Provide an Input Directory
-Use `--in` to provide an input directory containing input FASTQ files<STRING, optional, no space in directory path is allowed, default is set to current directory>.
+Use `--in` to provide an input directory containing input FASTQ files<__STRING__, __optional__, no space in directory path is allowed, default is set to current directory>.
 
 ~~~
 Usage: scasa --in [arguments]
 Example: scasa --in /mnt/PROJECT/PROJECT_OUT/
 ~~~
 ### 6. Input FASTQ Files
-Use `--fastq` to provide fastq file names to the argument (not path to fastq files, just fastq file names, path should be stated in `--in` option), separate each file by commas, make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <STRING, optional, this option is for users with few fastq files to run. User could provide argument to __either__ `-samplesheet` or `--fastq` but not both. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`>
+Use `--fastq` to provide fastq file names to the argument (not path to fastq files, just fastq file names, path should be stated in `--in` option), separate each file by commas, make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <__STRING__, __optional__, this option is for users with few fastq files to run. User could provide argument to __either__ `-samplesheet` or `--fastq` but not both. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`>.
 
 ~~~
 Usage: scasa --fastq [arguments]
@@ -102,14 +102,14 @@ Example 1: scasa --fastq Sample01_R1.fastq,Sample01_R2.fastq
 Example 2: scasa --fastq Sample01_R1.fastq,Sample01_R2.fastq,Sample_02_S1_L001_R1_001.fastq,Sample_02_S1_L001_R2_001.fastq
 ~~~
 ### 7. Provide a Samplesheet
-Use `--samplesheet` to provide a directory to a comma or tab-separated samplesheet file containing input FASTQ file names (Download an example of samplesheet file [__here__](https://www.dropbox.com/s/lw5gf7n3a3m7w02/SCASA_Sample_Samplesheet.csv)). One row one pair of fastq files, separated by a comma. __No header line.__ Make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <STRING, optional, this option is for users with many fastq files to run, if this option is not used, please supply fastq names to option `--fastq`. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`. No default for this option>,
+Use `--samplesheet` to provide a directory to a comma or tab-separated samplesheet file containing input FASTQ file names (Download an example of samplesheet file [__here__](https://www.dropbox.com/s/lw5gf7n3a3m7w02/SCASA_Sample_Samplesheet.csv)). One row one pair of fastq files, separated by a comma. __No header line.__ Make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <__STRING__, __optional__, this option is for users with many fastq files to run, if this option is not used, please supply fastq names to option `--fastq`. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`. No default for this option>.
 
 ~~~
 Usage: scasa --samplesheet [arguments]
 Example: scasa --samplesheet /mnt/PROJECT/My_Samplesheet.csv
 ~~~
 ### 8. Provide an Output Directory
-Use `--out` to provide an output directory to your analysis <STRING, optional, no space in the directory is allowed. Output will be generated under the stated output directory with a new folder with user-provided project name with timestamp suffix, default is set to current directory>.
+Use `--out` to provide an output directory to your analysis <__STRING__, __optional__, no space in the directory is allowed. Output will be generated under the stated output directory with a new folder with user-provided project name with timestamp suffix, default is set to current directory>.
 
 ~~~
 Usage: scasa --out [arguments]
@@ -124,7 +124,7 @@ Usage: scasa --ref [arguments]
 Example: scasa --ref /mnt/PROJECT/refMrna.fa
 ~~~
 ### 10. To Index Reference Fasta File
-Use `--index` to run indexing for reference fasta file <STRING, optional, provide YES or NO to the option. Default is set to YES>.
+Use `--index` to run indexing for reference fasta file <__STRING__, __optional__, provide YES or NO to the option. Default is set to __YES__>.
 
 ~~~
 Usage: scasa --index [arguments]
@@ -135,7 +135,7 @@ Arguments available (Default is YES):
 ~~~
 ### 11. Index File Directory if Index was Prebuilt
 
-Use `--index_dir` to provide a directory to reference fasta index file if `--index` is set to NO <STRING, optional, right now scasa only supports __salmon__ or __kallisto__ indexed-fasta files. No space in directory path is allowed, no default>.
+Use `--index_dir` to provide a directory to reference fasta index file if `--index` is set to NO <__STRING__, __optional__, right now scasa only supports __salmon__ or __kallisto__ indexed-fasta files. No space in directory path is allowed, no default>.
 
 ~~~
 Usage: scasa --index_dir [arguments]
@@ -143,7 +143,7 @@ Example: scasa --index_dir /mnt/PROJECT/refMrna.fa.idx
 ~~~
 ### 12. Provide a Whitelist for Barcode Correction
 
-Use `--whitelist` to provide a white list file path for barcode correction. <STRING, optional, Note that this option will be required if `--xmatrix` is set to YES for Xmatrix generation. No space in directory path is allowed, no default>.
+Use `--whitelist` to provide a white list file path for barcode correction. <__STRING__, __optional__, Note that this option will be required if `--xmatrix` is set to YES for Xmatrix generation. No space in directory path is allowed, no default>.
 
 ~~~
 Usage: scasa --whitelist [arguments]
@@ -151,7 +151,7 @@ Example: scasa --whitelist /mnt/PROJECT/whitelist.txt
 ~~~
 ### 13. Sequencing Technology Used
 
-Use `--tech` to provide the technlogy used for sequencing <STRING, optional. Currently, scasa only supports sequencing output from 10X 3'  Chromium V1, V2 and V3 chemistries. Default is set to 10xv3>.
+Use `--tech` to provide the technlogy used for sequencing <STRING, optional. Currently, scasa only supports sequencing output from 10X 3'  Chromium V1, V2 and V3 chemistries. Default is set to __10xv3__>.
 
 ~~~
 Usage: scasa --tech [arguments]
@@ -171,7 +171,7 @@ Example: scasa --cellthreshold 35000
 ~~~
 ### 15. Set the Number of Threads to Use
 
-Use `--nthreads` to set the number of threads to be used for running scasa <NUMERIC, optional, set a higher number of threads for faster processing. Default is set to 4>.
+Use `--nthreads` to set the number of threads to be used for running scasa <NUMERIC, optional, set a higher number of threads for faster processing. Default is set to __4__>.
 
 ~~~
 Usage: scasa --nthreads [arguments]
@@ -179,14 +179,14 @@ Example: --nthreads 16
 ~~~
 ### 16. Post-alignment Directory if Alignment was Done in Prior
 
-Use `--postalign_dir` to provide a directory to post-alignment files if alignment has been done in prior <STRING, optional, this option is only valid if `--align` is set to __NO__. No space in directory path is allowed, no default. Currently we __only supports output from alevin or bustools__>.
+Use `--postalign_dir` to provide a directory to post-alignment files if alignment has been done in prior <__STRING__, __optional__, this option is only valid if `--align` is set to __NO__. No space in directory path is allowed, no default. Currently we __only supports output from alevin or bustools__>.
 
 ~~~
 Usage: scasa --postalign_dir [arguments]
 Example: scasa --postalign_dir /mnt/PROJECT/ALIGNMENT_OUTPUT/
 ~~~
 ### 17. To Generate Xmatrix
-Use `--createxmatrix` to generate a X-matrix reference file <STRING, optional, provide YES or NO to the option. X-matrix is a matrix containing the starting values EM-algorithm. We provide Xmatrix in our scasa package in prior so users do not need to generate a reference matrix on his/her own. Currently scasa provides two Xmatrix reference files, which supports alignment output from salmon alevin or alignment output from kallisto bus, which can be set by option `--xmatrix`. Default is set to NO>.
+Use `--createxmatrix` to generate a X-matrix reference file <__STRING__, __optional__, provide YES or NO to the option. X-matrix is a matrix containing the starting values EM-algorithm. We provide Xmatrix in our scasa package in prior so users do not need to generate a reference matrix on his/her own. Currently scasa provides two Xmatrix reference files, which supports alignment output from salmon alevin or alignment output from kallisto bus, which can be set by option `--xmatrix`. Default is set to __NO__>.
 
 ~~~
 Usage: scasa --createxmatrix [arguments]
@@ -197,7 +197,7 @@ Arguments available (Default is NO):
 ~~~
 ### 18. X-Matrix directory
 
-Use `--xmatrix` to provide a Xmatrix reference file if `--createxmatrix` is set to NO <STRING, optional, two preset options: __alevin__ or __bustools__. Give argument __alevin__ to use Xmatrix for alevin alignment output or give __bustools__ as argument to use Xmatrix for bustools alignment output data. If a directory is given, no space in directory path is allowed. If option is not set, default is set to use scasa prebuilt Xmatrix for __alevin__ alignment output data>.
+Use `--xmatrix` to provide a Xmatrix reference file if `--createxmatrix` is set to NO <__STRING__, __optional__, two preset options: __alevin__ or __bustools__. Give argument __alevin__ to use Xmatrix for alevin alignment output or give __bustools__ as argument to use Xmatrix for bustools alignment output data. If a directory is given, no space in directory path is allowed. If option is not set, default is set to use scasa prebuilt Xmatrix for __alevin__ alignment output data>.
 
 ~~~
 Usage: scasa --xmatrix [arguments]
