@@ -94,7 +94,7 @@ Usage: scasa --in [arguments]
 Example: scasa --in /mnt/PROJECT/PROJECT_OUT/
 ~~~
 ### 6. Input FASTQ Files
-Use `--fastq` to provide full fastq file names to the argument, separate each file by commas, make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <STRING, optional, this option is for users with few fastq files to run. User could provide argument to __either__ `-samplesheet` or `--fastq` but not both. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`>
+Use `--fastq` to provide fastq file names to the argument (not path to fastq files, just fastq file names, path should be stated in `--in` option), separate each file by commas, make sure that you have labeled __R1__ and __R2__ in each paired fastq names and the file prefix should be the same for each pair of fastq files <STRING, optional, this option is for users with few fastq files to run. User could provide argument to __either__ `-samplesheet` or `--fastq` but not both. If both `--samplesheet` and `--fastq` options are not provided, scasa will look for fastq files in the input directory supplied by user via option `--in`>
 
 ~~~
 Usage: scasa --fastq [arguments]
