@@ -6,7 +6,7 @@ __scasa__ is a single cell transcript quantification software designed for singl
 
 ## scasa format
 
-__scasa__ works with raw __FASTQ__ files directly or  __Salmon Alevin, Kallisto scasa__ alignment output files could be supplied to scasa for scRNA-Sequencing quantification, which can be generated efficiently from raw sequencing data using the respective tools, e.g. using [__scasa__](https://github.com/eudoraleer/scasa/tutorial).
+__scasa__ works with raw __FASTQ__ files directly or  __Salmon Alevin, Kallisto Bustools__ alignment output files could be supplied to scasa for scRNA-Sequencing quantification, which can be generated efficiently from raw sequencing data using the respective tools, e.g. using [__scasa__](https://github.com/eudoraleer/scasa/tutorial).
 
 ## Usage
 
