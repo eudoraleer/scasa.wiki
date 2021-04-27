@@ -125,7 +125,7 @@ Example: scasa --ref /mnt/PROJECT/refMrna.fa
 ~~~
 ### 10. To Index Reference Fasta File
 Use `--index` to run indexing for reference fasta file <__STRING__, __optional__, provide YES or NO to the option. Default is set to __YES__>.
-
+Scasa utilizes Alevin/Kallisto-bustools for mapping reads to the reference sequences of transcripts and extracting the eqclasses. Currently, Scasa uses only transcript sequences for indexing,  decoy sequences recommended in Salmon are not used.
 ~~~
 Usage: scasa --index [arguments]
 
