@@ -2,7 +2,9 @@ This page presents an example of a copy-paste script to build an X-matrix and re
 
 Before running the script below, users need to install polyester with modifications. We utilize the polyester package (Bioconductor) to simulate RNA-seq reads of 10XGenomics, as described in the original paper of Scasa. Particularly, we modified the cdnaf.rda and fix bugs in generate_fragments.R of the package. These files can be downloaded from [Scasa_Paper_Codes_Data](https://www.dropbox.com/sh/286ixd3onb9pi5z/AAAxKdAC6vxRBhnepiM6qnoEa/FIGURE_DATA/Simulated_Data/GenerateSimdata?dl=0&subfolder_nav_tracking=1). Users can download, replace in the source codes of the polyester package, then re-install polyester. Alternatively, the version of modified polyester can be obtained directly by emailing to trungnghia.vu@ki.se.
 
+It is noted that the codes in this example are still cumbersome, and are expected to be improved in later versions of Scasa.
 
+#### To create X-matrix and other relevant files for a new annotation
 ```sh
 ##################
 ### require reformat.sh file from bbmap (https://sourceforge.net/projects/bbmap/)
