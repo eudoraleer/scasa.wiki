@@ -85,5 +85,7 @@ cp OUTPUT/txp2gene.tsv $scasaPath/REFERENCE/txp2gene_hg38.tsv
 #now run as the instruction on the scasa webpage: https://github.com/eudoraleer/scasa
 
 ```
+The output of script above for Drosophila_melanogaster.BDGP6.32.108 is provided at the https://github.com/eudoraleer/scasa/blob/main/Anno/Drosophila_melanogaste_Anno.zip
+
 
 
