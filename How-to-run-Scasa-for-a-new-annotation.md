@@ -57,7 +57,8 @@ Rscript $scasaPath/../aux/gen_tx2gene.R cdna=$refFile gtf=$gtfFile sqlite=$sqlit
 cp $txp2geneFile $scasaPath/REFERENCE/txp2gene_hg38.tsv
 
 #create X-matrix
-scasa --createxmatrix YES --xmatrix $xmatrixFile --ref $refCleanFile --whitelist $whiteListFn
+#scasa --createxmatrix YES --xmatrix $xmatrixFile --ref $refCleanFile --whitelist $whiteListFn
+perl $scasaPath/SCRIPTS/SCASA_WRAP_V1.0.0.pl --createxmatrix YES --xmatrix $xmatrixFile --ref $refCleanFile --whitelist $whiteListFn
 
 #create isoformMapper
 newxmatrixFile=$PWD/SCASA_My_Project_*/0PRESETS/SIMULATE_XMATRIX/Xmatrix.RData
