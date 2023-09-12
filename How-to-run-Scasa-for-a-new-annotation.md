@@ -51,7 +51,8 @@ xmatrixFile=$PWD/Xmatrix.RData #fake and redundant Xmatrix file to run scasa, wh
 isoformMapperFile=$PWD/isoform_groups_Drosophila_melanogaster_BDGP6_mapper.RData
 
 # create txp2gene file and clean the cdna to keep only transcripts existing in gtf annotation. The refCleanFile will be used for downstream analysis
-Rscript $scasaPath/../aux/gen_tx2gene.R cdna=$refFile gtf=$gtfFile sqlite=$sqliteFile cdnaout=$refCleanFile out=$txp2geneFile
+Rscript $scasaPath/../aux/gen_tx2gene.R cdna=$refFile gtf=$gtfFile anntype=ENSEMBL sqlite=$sqliteFile cdnaout=$refCleanFile out=$txp2geneFile
+### NOTE: if the annotation is from GENCODE, replace the anntype above by: anntype=GENCODE
 
 #update txp2geneFile in the scasa/REFERENCE/ (DO IT BEFORE the step of creating X-matrix)
 cp $txp2geneFile $scasaPath/REFERENCE/txp2gene_hg38.tsv
