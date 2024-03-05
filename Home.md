@@ -144,7 +144,7 @@ Example: scasa --index_dir /mnt/PROJECT/refMrna.fa.idx
 ~~~
 ### 12. Provide a Whitelist for Barcode Correction
 
-Use `--whitelist` to provide a white list file path for barcode correction. <__STRING__, __optional__, Note that this option will be required if `--xmatrix` is set to YES for Xmatrix generation. No space in directory path is allowed, no default>. For more information on the white lists to be used for different versions, visit to obtain the relevant whitelist from 10X Genomics: https://kb.10xgenomics.com/hc/en-us/articles/115004506263-What-is-a-barcode-whitelist
+Use `--whitelist` to provide a white list file path for barcode correction. <__STRING__, __optional__, Note that this option will be required if `--xmatrix` is set to YES for Xmatrix generation. No space in the directory path is allowed, no default>. For more information on the white lists to be used for different versions, visit the following link to obtain the relevant whitelist from 10X Genomics: https://kb.10xgenomics.com/hc/en-us/articles/115004506263-What-is-a-barcode-whitelist
 
 ~~~
 Usage: scasa --whitelist [arguments]
