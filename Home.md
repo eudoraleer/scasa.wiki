@@ -117,7 +117,7 @@ Example: scasa --out /mnt/PROJECT/SCASA_OUT/
 ~~~
 
 ### 9. Reference Transcriptome Fasta File
-Use `--ref` to provide reference fasta file path <STRING, required, provide a fasta reference file, currently scasa only supports hg38. Users could UCSC Hg38 reference fasta file [__here__](http://hgdownload.cse.ucsc.edu/goldenpath/hg38/bigZips/refMrna.fa.gz). No default for this option>.
+Use `--ref` to provide reference fasta file path <STRING, required, provide a fasta reference file, currently scasa supports hg38 with the prebuilt annotation. Users could UCSC Hg38 reference fasta file [__here__](http://hgdownload.cse.ucsc.edu/goldenpath/hg38/bigZips/refMrna.fa.gz). No default for this option. However, users can consider to run Scasa for other annotations and species by following the [__instruction here__](https://github.com/eudoraleer/scasa/tree/main/Anno) >.
 
 ~~~
 Usage: scasa --ref [arguments]
