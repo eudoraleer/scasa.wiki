@@ -30,8 +30,10 @@ gunzip Drosophila_melanogaster.BDGP6.32.cdna.all.fa.gz
 gunzip Drosophila_melanogaster.BDGP6.32.108.gtf.gz
 
 #download whiteList file
-wget  https://github.com/10XGenomics/cellranger/raw/master/lib/python/cellranger/barcodes/3M-february-2018.txt.gz
+#wget  https://github.com/10XGenomics/cellranger/raw/master/lib/python/cellranger/barcodes/3M-february-2018.txt.gz
+wget https://github.com/pachterlab/kite/raw/master/docs/3M-february-2018.txt.gz
 gunzip 3M-february-2018.txt.gz
+
 
 #download scasa from github
 git clone https://github.com/eudoraleer/scasa.git
